@@ -25,11 +25,11 @@ Status    : Building The Future...
 
 # ⚡ System Status
 
-![](https://github-readme-stats.vercel.app/api?username=Serea404-ui&show_icons=true&theme=tokyonight&hide_border=true)
+![](https://github-readme-stats.vercel.app/api?username=zbdn-ajaa&show_icons=true&theme=tokyonight&hide_border=true)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=Serea404-ui&theme=tokyonight&hide_border=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=zbdn-ajaa&theme=tokyonight&hide_border=true)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Serea404-ui&layout=compact&theme=tokyonight&hide_border=true)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=zbdn-ajaa&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -56,7 +56,7 @@ Status    : Building The Future...
 
 <p align="center">
 
-<a href="https://github.com/Serea404-ui">
+<a href="https://github.com/zbdn-ajaa">
 <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
 </a>
 
@@ -78,7 +78,7 @@ Status    : Building The Future...
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Serea404-ui&label=VISITORS&color=00F5FF&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=zbdn-ajaa&label=VISITORS&color=00F5FF&style=for-the-badge"/>
 
 </p>
 
